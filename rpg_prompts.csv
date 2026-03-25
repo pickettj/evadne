@@ -1,0 +1,135 @@
+situation_type,position,companions,outcome,blood_points_range,prompt
+combat,controlled,no,failure,any,You falter in your attack: take 1 BP damage; pay an additional 1 BP if you wish to succeed in your attack anyway (for a total of 2 BP).
+combat,controlled,no,partial,any,"Minor complication: a mortal recognizes you as something other than human; or a vampire recognizes your clan; or an elder recognizes your lineage. (If there is no plausible way for such an identification to result in a complication, then this roll counts as a success.) You may spend 1 BP to avoid the complication."
+combat,controlled,no,success,any,Your strike finds its mark with practiced precision: blood splatters into your face. Gain 1 BP.
+combat,controlled,no,critical,any,"You dominate completely - not only do you defeat them, but you defeat an additional appointent, and gain a BP."
+combat,controlled,yes,failure,any,Your companion gets in the way of your assault and is injured. You may pay 1 BP to avert the outcome. You may pay 1 BP to succeed anyway. (2 BP if you choose to do both.)
+combat,controlled,yes,partial,any,"You hesitate, creating a minor complication: your companion is exposed to counterattack and is injured, even though your attack gets through. Spend 1 BP to shield them, or accept that you end up in a risky position."
+combat,controlled,yes,success,any,You and your companion execute your plan flawlessly: gain a BP.
+combat,controlled,yes,critical,any,Your teamwork exceeds expectations - you gain a BP and if you have an injured companion they are healed.
+combat,risky,no,failure,any,"Things go badly. You suffer a deep wound that will take hours to heal (describe the injury based on context and how it limits you). You may pay 2 BP to avoid the harm, or 2 BP to succeed anyway (but not both)."
+combat,risky,no,partial,any,"You wound them but suffer consequences. Choose: take harm (a serious injury), face a complication (reinforcements arrive), or end up desperate (surrounded). You may pay 2 BP to avoid the consequence."
+combat,risky,no,success,any,You defeat your opponent through skill and supernatural resilience - describe your hard-won victory
+combat,risky,no,critical,any,You not only win but seize a major advantage: move up to Controlled position and gain 1 BP.
+combat,risky,yes,failure,any,"Your companion is knocked out of the scene, but will recover afterward. There is no option to prevent this outcome for your companion, but you may pay 2 BP to succeed anyway (i.e. move to a Partial Success)."
+combat,risky,yes,failure,any,"If your companion is skilled at combat, shift this outcome to a success. If your companion is not much of a fighter, shift to Desperate."
+combat,risky,yes,partial,any,Your companion is knocked out of the fight (but will recover after the end of the scene). You may pay 2 BP to avoid this negative outcome.
+combat,risky,yes,partial,low,"You succeed, but the sight of blood sends you into a frenzy."
+combat,risky,yes,success,any,You both prevail against the odds - describe how your partnership overcomes the danger
+combat,risky,yes,critical,any,Your coordinated effort achieves more than expected - you defeat multiple foes and gain a significant tactical advantage
+combat,desperate,no,failure,any,"You suffer severe harm: a wound that will take weeks to recover from, even with adequate blood (e.g., a severed limb). You may pay 3 BP to avoid this consequence, but the outcome of the roll remains Failure."
+combat,desperate,no,partial,any,"You succeed, suffer a wound that will take weeks to recover from, even with adequate blood (e.g., a severed limb). You may pay 3 BP to avoid this consequence."
+combat,desperate,no,success,any,"Against impossible odds, you survive through sheer ancient cunning - describe your miraculous escape from certain death"
+combat,desperate,no,critical,any,Choose from the following: double damage if opponent is using a clock for health; gain 2 BP; or move to Risky.
+combat,desperate,yes,failure,any,"Catastrophe: one of your companions is severely wounded, in a way that will take days or months to recover (knocked out of the adventure). You may pay 4 BP to avert this outcome."
+combat,desperate,yes,failure,low,"You fail, and the sight of blood sends you into a frenzy that targets one of your companions."
+combat,desperate,yes,partial,any,"You succeed but at terrible cost: one of your companions is severely wounded, in a way that will take days or months to recover (knocked out of the adventure)."
+combat,desperate,yes,success,any,You both somehow survive the impossible - describe the bond forged in this crucible of violence
+combat,desperate,yes,critical,any,Together you achieve a legendary victory - this desperate moment becomes a triumph that will be remembered for centuries
+combat,desperate,yes,failure,low,"Shield maiden of Athens: an opponent strikes a blow at a companion that would end them, but Evadne puts up a shield (or an object that can serve as one) at the last miniute. You still fail in your action, but gain a BP."
+social,controlled,no,failure,any,"Your social approach falls flat: pay 1 BP to succeed anyway, or move to Risky position and try again."
+social,controlled,no,partial,any,"Minor complication: you reveal something about your ancient origins, or commit a breach of modern etiquette, or accidentally insult someone important. (If no such complication makes sense, count as success.) You may spend 1 BP to smooth it over."
+social,controlled,no,success,any,Your diplomatic efforts succeed smoothly: gain 1 point of standing or learn a valuable piece of information.
+social,controlled,no,critical,any,"You not only succeed but gain unexpected leverage: learn a secret about someone present, or gain influence over an additional person."
+social,controlled,yes,failure,any,"Your companion commits a social faux pas that reflects poorly on you both. You may pay 1 BP to cover for them, or 1 BP to succeed anyway (2 BP for both)."
+social,controlled,yes,partial,any,"You succeed but your companion's inexperience creates a minor complication: they reveal something they shouldn't, or offend someone. Spend 1 BP to manage the situation, or end up in a risky position."
+social,controlled,yes,success,any,"You work together perfectly, complementing each other's strengths: gain 1 point of standing or information."
+social,controlled,yes,critical,any,"Your combined presence commands respect: gain standing with multiple groups, or heal any social damage your companion has suffered."
+social,risky,no,failure,any,"Social disaster: you make a dangerous enemy or lose significant standing that will affect future interactions. You may pay 2 BP to limit the damage, or 2 BP to succeed anyway (but not both)."
+social,risky,no,partial,any,"You achieve your goal but face consequences: Evadne's temper comes out and she deliberately insults someone important, consequences be damned. You may pay 2 BP to avoid this complication."
+social,risky,no,partial,any,"You succeed, but one of your companions shows up at an inopportune time to complicate matters. If this does not make sense in context, pay 1 BP instead."
+social,risky,no,partial,any,"You succeed, but the situation escalates for reasons outside your control: move to Desperate, or pay 2 BP."
+social,risky,no,success,any,You navigate the treacherous social waters successfully through wit and ancient wisdom
+social,risky,no,critical,any,Your social maneuvering succeeds brilliantly: move to Controlled position and gain valuable information or allies.
+social,risky,yes,failure,any,Your companion is socially discredited or embarrassed in a way that removes them from this social scene (though they'll recover afterward). You may pay 2 BP to succeed anyway (move to Partial Success).
+social,risky,yes,partial,any,"Your companion becomes the target of gossip, scandal, or social attack (removed from scene but recovers afterward). You may pay 2 BP to shield them from this outcome."
+social,risky,yes,success,any,You both succeed despite the social minefield - describe how you protected each other
+social,risky,yes,critical,any,Your coordinated social effort opens unexpected doors or reveals important secrets
+social,desperate,no,failure,any,"Complete social catastrophe: you are branded as persona non grata or outcast, affecting interactions for weeks or months. You may pay 3 BP to avoid this consequence, but the outcome remains Failure."
+social,desperate,no,partial,any,You succeed but are socially damaged in a way that will take weeks or months to repair (major reputation loss). You may pay 3 BP to avoid this consequence.
+social,risky,no,partial,any,"Evadne succeeds, but the action stirs up memories of a past trauma or unresolved conflict"
+social,desperate,no,success,any,Through desperate social maneuvering you salvage the situation - describe your brilliant last-minute save
+social,desperate,no,critical,any,Choose: gain major influence over multiple important figures; learn a devastating secret; or move to Risky position.
+social,desperate,yes,failure,any,Social apocalypse: your companion is socially destroyed in a way that removes them from the adventure (days or months to recover). You may pay 4 BP to prevent this outcome.
+social,desperate,yes,failure,low,"A failed roll in desperate circumstances on low blood points: not good. However, Evadne has her friends with her and is a master of diplomacy: she snatches improbable success from the jaws of failure. You succeed, move to Controlled position, and gain 2 blood points."
+social,desperate,yes,partial,any,"You succeed, but your companion nearly blows it when the consequences are most dire, leading to a falling out that lasts the rest of the adventure. You may pay 3 BP to avoid this outcome."
+social,desperate,no,partial,low,"If you are in the modern period, your Antedeluvian status comes into play, making this an unqualified success instead of partial. If you are in the ancient period, your inexperience moves this result to a failure unless you pay 1 BP."
+social,desperate,yes,success,any,You both survive complete social disaster - describe the alliance forged in shared adversity
+social,desperate,yes,critical,any,"Not only do you succeed, but you move the situation into Controlled position."
+stealth,controlled,no,failure,any,You're spotted but can withdraw safely: lose the opportunity or pay 1 BP to try again. Pay 1 BP to succeed despite being seen (2 BP total if you do both).
+stealth,controlled,no,partial,any,"Minor complication: you leave traces (supernatural signature, physical evidence, or witness testimony). (If no such complication makes sense, count as success.) You may spend 1 BP to erase the evidence."
+stealth,controlled,no,success,any,You infiltrate flawlessly using shadow and supernatural grace: gain bonus information or positioning.
+stealth,controlled,no,critical,any,"Perfect stealth reveals more than intended: discover additional secrets, bypass extra security, or position yourself advantageously for what comes next."
+stealth,controlled,yes,failure,any,"Your companion is detected but you remain hidden. You may pay 1 BP to help them escape, or 1 BP to succeed in your infiltration anyway (2 BP for both)."
+stealth,controlled,yes,partial,any,"You succeed but your companion is nearly detected, creating a minor complication: security is alerted or their cover is blown. Spend 1 BP to help them, or end up in a risky position."
+stealth,controlled,yes,success,any,You move together like synchronized shadows: gain bonus information or perfect positioning.
+stealth,controlled,yes,critical,any,Your coordinated infiltration exceeds all expectations: access restricted areas and heal any stealth-related problems your companion has suffered.
+stealth,risky,no,failure,any,"You're caught and face immediate consequences: guards pursue you, alarms sound, or your cover identity is blown (affecting future infiltrations). You may pay 2 BP to escape cleanly, or 2 BP to succeed anyway (but not both)."
+stealth,risky,no,partial,any,"You avoid detection but face consequences. Choose: security is heightened (future stealth harder), your escape route is compromised, or you end up desperate (trapped with limited options). You may pay 2 BP to avoid the consequence."
+stealth,risky,no,success,any,You remain hidden through supernatural cunning and centuries of experience
+stealth,risky,no,critical,any,Your stealth creates a perfect opportunity: move to Controlled position and gain significant advantage over your targets.
+stealth,risky,yes,failure,any,Your companion is captured or compromised in a way that removes them from the infiltration (they'll be available after the scene ends). You may pay 2 BP to succeed anyway (move to Partial Success).
+stealth,risky,yes,partial,any,Your companion is caught or compromised (removed from scene but recovers afterward). You may pay 2 BP to help them escape this fate.
+stealth,risky,yes,success,any,You both evade detection through careful coordination and mutual support
+stealth,risky,yes,critical,any,Your joint infiltration uncovers valuable intelligence or creates multiple tactical advantages
+stealth,desperate,no,failure,any,"Complete exposure: you're identified and hunted in a way that will affect you for weeks or months (blown cover, wanted status, or supernatural mark). You may pay 3 BP to avoid this consequence, but the outcome remains Failure."
+stealth,desperate,no,partial,any,You succeed but are exposed in a way that will haunt you for weeks or months (compromised identity or supernatural tracking). You may pay 3 BP to avoid this consequence.
+stealth,desperate,no,success,any,Through impossible shadow-work you achieve what should have been impossible - describe your legendary infiltration
+stealth,desperate,no,critical,any,Choose: completely compromise a major target; gain access to their most protected secrets; or move to Risky position.
+stealth,desperate,yes,failure,any,Infiltration disaster: your companion is captured or compromised in a way that removes them from the adventure (days or months to recover). You may pay 4 BP to prevent this outcome.
+stealth,desperate,yes,partial,any,You succeed but your companion is captured or compromised in a way that removes them from the adventure (days or months to recover).
+stealth,desperate,yes,success,any,You both achieve the impossible infiltration - describe the trust and skill that saved you both
+stealth,desperate,yes,critical,any,Together you pull off a legendary infiltration that will be whispered about in supernatural circles for decades
+action,controlled,no,failure,any,"Your physical attempt fails: take 1 BP of fatigue or strain. Pay 1 BP to try again with a different approach, or 1 BP to succeed anyway (2 BP total if you do both)."
+action,controlled,no,partial,any,"Minor complication: the effort takes longer than expected, equipment fails, or you attract unwanted attention. (If no such complication makes sense, count as success.) You may spend 1 BP to power through quickly."
+action,controlled,no,success,any,Your supernatural conditioning serves you perfectly: accomplish your goal with impressive efficiency or style.
+action,controlled,no,critical,any,"Your physical prowess exceeds expectations: accomplish additional objectives, or gain advantage for your next action."
+action,controlled,yes,failure,any,"Your companion is strained or injured by the physical effort. You may pay 1 BP to assist them and prevent injury, or 1 BP to succeed anyway (2 BP for both)."
+action,controlled,yes,partial,any,"You succeed but your companion struggles with the physical demands, creating a minor complication: they're slowed down, equipment breaks, or they need help. Spend 1 BP to assist them, or end up in a risky position."
+action,controlled,yes,success,any,"You work together flawlessly, combining mortal determination with supernatural ability: gain bonus effectiveness."
+action,controlled,yes,critical,any,Your combined physical effort achieves remarkable results: complete multiple objectives and heal any strain your companion has suffered.
+action,risky,no,failure,any,"Physical failure with consequences: you suffer injury that will take hours to heal (sprained joints, exhaustion, etc.). You may pay 2 BP to push through the pain, or 2 BP to succeed anyway (but not both)."
+action,risky,no,partial,any,"You succeed but face consequences. Choose: take physical harm (injury requiring time to heal), face a complication (equipment destroyed or time pressure), or end up desperate (trapped or exhausted). You may pay 2 BP to avoid the consequence."
+action,risky,no,success,any,You accomplish your goal through supernatural resilience and centuries of experience
+action,risky,no,critical,any,Your physical achievement creates new opportunities: move to Controlled position and gain tactical advantage.
+action,risky,yes,failure,any,Your companion is injured or exhausted in a way that removes them from physical activity (they'll recover after the scene). You may pay 2 BP to succeed anyway (move to Partial Success).
+action,risky,yes,partial,any,Your companion is injured or exhausted (removed from scene but recovers afterward). You may pay 2 BP to share their burden and prevent this outcome.
+action,risky,yes,success,any,You both overcome the physical challenge through determination and teamwork
+action,risky,yes,critical,any,Your coordinated effort accomplishes multiple physical objectives or overcomes seemingly impossible obstacles
+action,desperate,no,failure,any,"Something catastrophic happens to the environment: the building collapses, the curtains burst into flames, etc. You may pay 3 BP to avoid this consequence, but the outcome remains Failure."
+action,desperate,no,partial,any,You succeed but suffer severe physical consequences: injury requiring weeks to heal even with adequate blood. You may pay 3 BP to avoid this consequence.
+action,desperate,no,success,any,Your supernatural nature saves you from what should have been impossible - describe the inhuman feat
+action,desperate,no,critical,any,Choose: accomplish multiple major physical objectives; gain 2 BP from supernatural exertion; or move to Risky position.
+action,desperate,yes,failure,any,Physical catastrophe: your companion suffers severe injury that removes them from the adventure (days or months to recover). You may pay 4 BP to prevent this outcome.
+action,desperate,yes,partial,any,You succeed but your companion suffers severe injury that removes them from the adventure (days or months to recover).
+action,desperate,yes,success,any,You both achieve the physically impossible - describe the bond created through shared superhuman effort
+action,desperate,yes,critical,any,Together you accomplish a legendary physical feat that defies natural law and will be remembered for ages
+occult,controlled,no,failure,any,"Pay 1 BP to succeed, or reroll with a non-occult approach in Risky position."
+occult,controlled,no,partial,any,Reroll in Risky position.
+occult,controlled,no,partial,any,"Reroll in Desperate position, or pay 2 BP to succeed without complications."
+occult,controlled,no,success,any,Darkness bends to your ancient will perfectly: your Obtenebration succeeds and you gain insight or supernatural advantage.
+occult,controlled,no,critical,any,"Your shadow mastery exceeds intentions: accomplish additional supernatural effects, or gain 1 BP from the connection to primordial darkness."
+occult,controlled,yes,failure,any,"Your supernatural powers react poorly to your companion's presence, potentially harming them. You may pay 1 BP to shield them from supernatural backlash, or 1 BP to succeed anyway (2 BP for both)."
+occult,controlled,yes,failure,any,"Your supernatural attempt failed, but if one of your companion has any occult abilities that apply, they succeed."
+occult,controlled,yes,partial,any,"You succeed but your shadows affect your companion unpredictably, creating a minor complication: they're frightened, marked by darkness, or temporarily affected. Spend 1 BP to protect them, or end up in a risky position."
+occult,controlled,yes,success,any,Your supernatural abilities work in harmony: accomplish your goal while keeping your companion safe from supernatural side effects.
+occult,controlled,yes,critical,any,Your combined supernatural efforts create unprecedented results: achieve multiple mystical objectives and heal any supernatural harm your companion has suffered.
+occult,risky,no,failure,any,"Supernatural backlash: you suffer mystical harm that will take hours to recover from (shadow-burn, spiritual exhaustion, etc.). You may pay 2 BP to channel the backlash safely, or 2 BP to succeed anyway (but not both)."
+occult,risky,no,failure,low,"The occult maneuver you attempted ends in failure... or does it? Flip a coin: heads and your failure is a critical success; tails, and you fail in Desperate position."
+occult,risky,no,partial,any,"Your discipline succeeds but with consequences. Choose: suffer supernatural harm (mystical backlash), face a complication (attract hostile supernatural attention), or end up desperate (shadow realm intrusion). You may pay 2 BP to avoid the consequence."
+occult,risky,no,success,any,Your Obtenebration overcomes supernatural resistance through ancient mastery and force of will
+occult,risky,no,critical,any,Your shadow mastery creates new supernatural opportunities: move to Controlled position and gain significant mystical advantage.
+occult,risky,yes,failure,any,Your companion is affected by supernatural forces beyond their understanding (removed from mystical activities but recovers after the scene). You may pay 2 BP to succeed anyway (move to Partial Success).
+occult,risky,yes,partial,any,Your companion is overwhelmed by exposure to supernatural forces (removed from scene but recovers afterward). You may pay 2 BP to shield them from the mystical overflow.
+occult,risky,yes,success,any,You both navigate the supernatural dangers through careful mystical coordination
+occult,risky,yes,critical,any,Your joint supernatural working achieves remarkable mystical results or opens new occult possibilities
+occult,desperate,no,failure,any,"Severe supernatural consequences: mystical damage that will take weeks to heal (damaged connection to Obtenebration, spiritual scarring, etc.). You may pay 3 BP to avoid this consequence, but the outcome remains Failure."
+occult,desperate,no,failure,low,"The dark blood magic rejuvenates: you still fail in your attempt, but gain 3 BP."
+occult,desperate,no,partial,any,You succeed but suffer severe supernatural consequences: mystical damage requiring weeks to repair your connection to the shadow realm. You may pay 3 BP to avoid this consequence.
+occult,desperate,no,success,any,Through forbidden shadow techniques you achieve what should be impossible - describe your mastery of primordial darkness
+occult,desperate,no,critical,any,Choose: unlock permanent new Obtenebration capability; gain 2 BP from shadow realm connection; or move to Risky position.
+occult,desperate,yes,failure,any,Mystical catastrophe: your companion is spiritually damaged in a way that removes them from the adventure (days or months to recover). You may pay 4 BP to prevent this outcome.
+occult,desperate,yes,partial,any,You succeed but your companion suffers severe supernatural damage that removes them from the adventure (days or months to recover).
+occult,desperate,yes,success,any,"In addition to your success, gain a BP."
+occult,desperate,yes,critical,any,"Move up to Desparate position. If you have any wounded or knocked out companions, one of them can recover."
+occult,desperate,no,critical,low,"You unlock a new occult ability: make up a new twist, or turn to the rule book for inspiration."
